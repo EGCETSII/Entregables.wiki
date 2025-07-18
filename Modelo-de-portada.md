@@ -1,5 +1,4 @@
-# Nombre del proyecto, por ejemplo: salmorejo-hub
-(usar el nombra del proyecto siguiendo el patrón indicado)
+# Nombre del proyecto, por ejemplo: csv-hub (usar el nombra del proyecto siguiendo el patrón indicado)
 * grupo X (1, 2 o 3 según corresponda)
 * Curso escolar: 2024/2025
 * Asignatura: Evolución y gestión de la configuración
@@ -20,3 +19,6 @@
 * [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
 * [cualquier otro enlace de interés](https://loqueseadeinteres.org) 
 
+## Enlace a la documentación
+
+* [Enlace a la documentación principal] (https://github.com/) 
